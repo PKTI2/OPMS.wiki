@@ -4,6 +4,7 @@ Przed pracą nad projektem potrzebne są pewne przygotowania min.:
 * Instalacja plugina InteliJ "Lombok Plugin"
 * Dodanie pliku "application.properties"
 * Dodanie odpowiednich reguł dla plików ignorowanych.
+* Driver SQL
 
 # Toolbary
 
@@ -38,3 +39,12 @@ Plikami które chcielibyśmy ignorować są:
 * Folder .idea
 * wszystkie pliki *.iml
 * plik application.properties
+
+
+#Driver SQL
+
+By JDBC mogło działać potrzebny jest driver. Na serwerze remomte(Azure) używany jest Microsoft SQL Server więc potrzebny będzie JDBC driver od microsoftu do bazy danej lokalnej możesz potrzebować innego drivera i konfiguracji.
+
+## Jak dodać driver
+
+W inteliJ File->Project Structure dodać as Java i wskazać plik w wersji 4.2 
